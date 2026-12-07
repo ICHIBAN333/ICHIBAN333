@@ -1,16 +1,14 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ICHIBAN333/ICHIBAN333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=180&section=header&text=Kaiky%20André&fontSize=50&fontColor=ffffff&animation=fadeIn" />
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2575FC&center=true&vCenter=true&width=500&lines=Olá!+Eu+sou+o+Kaiky+André+👋;Estudante+de+Ciência+da+Computação;Desenvolvedor+Web" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+### Sobre mim
+- 🎓 Ciência da Computação na Univértix
+- 💻 Desenvolvimento web: HTML, CSS, JavaScript, PHP, Flutter
+
+### Tecnologias
+<img src="https://skillicons.dev/icons?i=html,css,js,php,tailwind,bootstrap,flutter,git" />
